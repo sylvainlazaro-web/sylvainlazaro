@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain Fitness — La 1ère salle de sport pour votre cerveau</title>
+    <meta name="description" content="Brain Fitness : entraînez votre mémoire, concentration, attention et esprit de synthèse. Une nouvelle forme de fitness, mais cérébral.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🧠</span>
+                <span class="logo-text">Brain <span class="accent">Fitness</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#concept">Le Concept</a></li>
+                <li><a href="#disciplines">Disciplines</a></li>
+                <li><a href="#pourquoi">Pourquoi</a></li>
+                <li><a href="#audience">Pour qui</a></li>
+                <li><a href="#contact" class="nav-cta">Rejoindre la liste</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-container">
+            <div class="hero-badge" data-animate="fade-up">
+                <span class="badge-dot"></span>
+                Nouveau concept
+            </div>
+            <h1 class="hero-title" data-animate="fade-up" data-delay="100">
+                Bouge ton corps.<br>
+                <span class="gradient-text">Stimule ton cerveau.</span>
+            </h1>
+            <p class="hero-subtitle" data-animate="fade-up" data-delay="200">
+                La première chaîne de fitness dédiée à votre muscle le plus puissant : <strong>le cerveau</strong>.
+                Une nouvelle forme de culturisme. Mais cérébral.
+            </p>
+            <div class="hero-actions" data-animate="fade-up" data-delay="300">
+                <a href="#contact" class="btn btn-primary btn-lg">
+                    <span>Investissez sur votre cerveau</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#concept" class="btn btn-ghost btn-lg">
+                    Découvrir le concept
+                </a>
+            </div>
+            <div class="hero-stats" data-animate="fade-up" data-delay="400">
+                <div class="stat">
+                    <span class="stat-number" data-count="4">0</span>
+                    <span class="stat-label">Disciplines cérébrales</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">Potentiel à débloquer</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">1<span class="stat-suffix">er</span></span>
+                    <span class="stat-label">Concept en France</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem" id="concept">
+        <div class="container">
+            <div class="problem-grid">
+                <div class="problem-content" data-animate="fade-right">
+                    <span class="section-tag">Le constat</span>
+                    <h2 class="section-title">
+                        Aucune salle de fitness n'existe pour notre muscle principal
+                    </h2>
+                    <p class="problem-text">
+                        Vous faites vos 10 000 pas. Vous allez à la salle. Vous êtes fan de l'Hyrox.
+                        <strong>Un esprit sain dans un corps sain</strong>, pas vrai ?
+                    </p>
+                    <p class="problem-text">
+                        Mais pendant que vous sculptez votre corps, votre cerveau, lui, <strong>s'atrophie</strong>.
+                        Comme un muscle sans effort, il perd en performance jour après jour.
+                    </p>
+                    <div class="problem-alert">
+                        <div class="alert-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                        </div>
+                        <div>
+                            <strong>Problème mondial :</strong> effondrement de l'attention, de la concentration et de l'effort intellectuel.
+                        </div>
+                    </div>
+                </div>
+                <div class="problem-visual" data-animate="fade-left">
+                    <div class="comparison-card">
+                        <div class="comparison-side comparison-gym">
+                            <div class="comparison-icon">🏋️</div>
+                            <h3>Salle de sport classique</h3>
+                            <ul>
+                                <li>Force</li>
+                                <li>Endurance</li>
+                                <li>Explosivité</li>
+                                <li>Souplesse</li>
+                            </ul>
+                        </div>
+                        <div class="comparison-vs">VS</div>
+                        <div class="comparison-side comparison-brain">
+                            <div class="comparison-icon">🧠</div>
+                            <h3>Brain Fitness</h3>
+                            <ul>
+                                <li>Mémoire</li>
+                                <li>Synthèse</li>
+                                <li>Concentration</li>
+                                <li>Attention</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Disciplines Section -->
+    <section class="disciplines" id="disciplines">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Les 4 disciplines</span>
+                <h2 class="section-title">Les muscles cognitifs<br>que l'on entraîne</h2>
+                <p class="section-desc">Chaque discipline cible une capacité cognitive essentielle. Comme en salle de sport, chaque "muscle" a son programme dédié.</p>
+            </div>
+            <div class="disciplines-grid">
+                <div class="discipline-card" data-animate="fade-up" data-delay="0">
+                    <div class="discipline-number">01</div>
+                    <div class="discipline-icon-wrap">
+                        <div class="discipline-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a7 7 0 0 1 7 7c0 2.38-1.19 4.47-3 5.74V17a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-2.26C6.19 13.47 5 11.38 5 9a7 7 0 0 1 7-7z"/><path d="M10 21h4"/><path d="M12 6v4"/><path d="M10 10h4"/></svg>
+                        </div>
+                    </div>
+                    <h3 class="discipline-title">La Mémoire</h3>
+                    <p class="discipline-desc">Parce qu'elle nourrit directement la créativité. Une mémoire entraînée, c'est un réservoir d'idées, de connexions et d'inspiration.</p>
+                    <div class="discipline-tag">Créativité &middot; Associations &middot; Rappel</div>
+                </div>
+                <div class="discipline-card" data-animate="fade-up" data-delay="100">
+                    <div class="discipline-number">02</div>
+                    <div class="discipline-icon-wrap">
+                        <div class="discipline-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="7.5 4.21 12 6.81 16.5 4.21"/><polyline points="7.5 19.79 7.5 14.6 3 12"/><polyline points="21 12 16.5 14.6 16.5 19.79"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                        </div>
+                    </div>
+                    <h3 class="discipline-title">L'Esprit de Synthèse</h3>
+                    <p class="discipline-desc">Pour absorber, trier et hiérarchiser l'information en continu. Transformer le bruit en signal clair.</p>
+                    <div class="discipline-tag">Analyse &middot; Structure &middot; Clarté</div>
+                </div>
+                <div class="discipline-card" data-animate="fade-up" data-delay="200">
+                    <div class="discipline-number">03</div>
+                    <div class="discipline-icon-wrap">
+                        <div class="discipline-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                        </div>
+                    </div>
+                    <h3 class="discipline-title">La Concentration</h3>
+                    <p class="discipline-desc">Aujourd'hui, c'est un super-pouvoir. Savoir rester focalisé dans un monde de distractions permanentes.</p>
+                    <div class="discipline-tag">Focus &middot; Deep Work &middot; Performance</div>
+                </div>
+                <div class="discipline-card" data-animate="fade-up" data-delay="300">
+                    <div class="discipline-number">04</div>
+                    <div class="discipline-icon-wrap">
+                        <div class="discipline-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                        </div>
+                    </div>
+                    <h3 class="discipline-title">L'Attention</h3>
+                    <p class="discipline-desc">Une véritable super-puissance à l'ère des notifications et du zapping mental. Ici, on apprend à résister au multitâche.</p>
+                    <div class="discipline-tag">Présence &middot; Résistance &middot; Éveil</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Method Section -->
+    <section class="method" id="pourquoi">
+        <div class="container">
+            <div class="method-grid">
+                <div class="method-content" data-animate="fade-right">
+                    <span class="section-tag">La méthode</span>
+                    <h2 class="section-title">Comme dans le sport.<br>Mais pour le cerveau.</h2>
+                    <div class="method-steps">
+                        <div class="method-step">
+                            <div class="step-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <div>
+                                <h4>De la discipline</h4>
+                                <p>Comme en salle, les résultats demandent de la régularité et de l'engagement.</p>
+                            </div>
+                        </div>
+                        <div class="method-step">
+                            <div class="step-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            </div>
+                            <div>
+                                <h4>Des séances encadrées</h4>
+                                <p>Des coachs cognitifs vous accompagnent avec des programmes adaptés à votre niveau.</p>
+                            </div>
+                        </div>
+                        <div class="method-step">
+                            <div class="step-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                            </div>
+                            <div>
+                                <h4>Du travail à la maison</h4>
+                                <p>Des exercices quotidiens pour ancrer les progrès et construire des habitudes durables.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="method-visual" data-animate="fade-left">
+                    <div class="objective-card">
+                        <div class="objective-header">
+                            <span class="objective-icon">🎯</span>
+                            <h3>L'objectif</h3>
+                        </div>
+                        <div class="objective-not">
+                            <span class="cross">✕</span>
+                            <span>Rendre les gens "plus intelligents"</span>
+                        </div>
+                        <div class="objective-yes">
+                            <span class="check">✓</span>
+                            <span>Les remettre en <strong>mouvement intellectuel</strong></span>
+                        </div>
+                        <div class="objective-quote">
+                            "Vous ne pouvez plus rester passifs. Investissez sur votre cerveau."
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audience Section -->
+    <section class="audience" id="audience">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Pour qui ?</span>
+                <h2 class="section-title">Ce concept va marcher.<br>Voici pourquoi.</h2>
+            </div>
+            <div class="audience-grid">
+                <div class="audience-card" data-animate="fade-up" data-delay="0">
+                    <div class="audience-emoji">👨‍👩‍👧‍👦</div>
+                    <h3>Les Parents</h3>
+                    <p>Ils voudront inscrire leurs ados. Face aux écrans et au zapping permanent, Brain Fitness devient une nécessité éducative.</p>
+                </div>
+                <div class="audience-card" data-animate="fade-up" data-delay="100">
+                    <div class="audience-emoji">💼</div>
+                    <h3>Les Adultes</h3>
+                    <p>Ils comprendront vite l'enjeu. Dans un monde professionnel qui exige toujours plus d'agilité mentale, l'entraînement cognitif est un avantage décisif.</p>
+                </div>
+                <div class="audience-card" data-animate="fade-up" data-delay="200">
+                    <div class="audience-emoji">🏢</div>
+                    <h3>Les Entreprises</h3>
+                    <p>Elles suivront. Investir dans la forme cognitive de ses équipes, c'est investir dans la performance collective.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Contact Section -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <div class="cta-card" data-animate="fade-up">
+                <div class="cta-content">
+                    <span class="section-tag section-tag--light">Lancement bientôt</span>
+                    <h2 class="cta-title">Soyez les premiers<br>à rejoindre Brain Fitness</h2>
+                    <p class="cta-desc">Laissez votre email pour être informé du lancement et bénéficier d'un accès prioritaire.</p>
+                    <form class="cta-form" id="ctaForm">
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="votre@email.com" required>
+                            <button type="submit" class="btn btn-primary">
+                                <span>Je m'inscris</span>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+                        <p class="form-note">Pas de spam. Juste l'essentiel.</p>
+                    </form>
+                    <div class="cta-success" id="ctaSuccess">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        <h3>Bienvenue dans le mouvement !</h3>
+                        <p>Vous serez parmi les premiers informés du lancement de Brain Fitness.</p>
+                    </div>
+                </div>
+                <div class="cta-visual">
+                    <div class="brain-pulse">
+                        <div class="brain-core">🧠</div>
+                        <div class="pulse-ring pulse-ring-1"></div>
+                        <div class="pulse-ring pulse-ring-2"></div>
+                        <div class="pulse-ring pulse-ring-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🧠</span>
+                    <span class="logo-text">Brain <span class="accent">Fitness</span></span>
+                    <p class="footer-tagline">Une nouvelle forme de culturisme. Mais cérébral.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#concept">Le Concept</a>
+                    <a href="#disciplines">Disciplines</a>
+                    <a href="#pourquoi">Pourquoi</a>
+                    <a href="#audience">Pour qui</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Brain Fitness. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
